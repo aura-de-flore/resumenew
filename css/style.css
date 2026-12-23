@@ -1,0 +1,198 @@
+/* ===== Soft Pink Theme for Resume Website ===== */
+
+:root {
+  --pink-bg: #fff5f8;
+  --pink-light: #ffe4ec;
+  --pink-main: #f7a8c0;
+  --pink-dark: #d6627f;
+  --text: #4a3a40;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+  background-color: var(--pink-bg);
+}
+
+/* ----- Header and navigation ----- */
+header {
+  background: linear-gradient(135deg, var(--pink-main), var(--pink-light));
+  text-align: center;
+  padding: 30px 20px 20px;
+  border-bottom: 4px solid var(--pink-dark);
+}
+
+header h1 {
+  margin: 0 0 15px;
+  color: var(--white);
+  text-shadow: 1px 2px 4px rgba(214, 98, 127, 0.5);
+  font-size: 2rem;
+}
+
+nav a {
+  display: inline-block;
+  margin: 4px 2px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: var(--white);
+  color: var(--pink-dark);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+  background-color: var(--pink-dark);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* ----- Main content ----- */
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px 30px;
+  background-color: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(214, 98, 127, 0.15);
+}
+
+h2 {
+  color: var(--pink-dark);
+  border-bottom: 2px solid var(--pink-light);
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+h3 {
+  color: #b84a68;
+  margin-bottom: 5px;
+}
+
+strong {
+  color: var(--pink-dark);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+li::marker {
+  color: var(--pink-main);
+}
+
+/* ----- Profile photo ----- */
+img {
+  display: block;
+  margin: 10px auto 20px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 5px solid var(--pink-main);
+  box-shadow: 0 4px 10px rgba(214, 98, 127, 0.3);
+}
+
+/* ----- Links inside content ----- */
+main a {
+  color: var(--pink-dark);
+  font-weight: 600;
+}
+
+main a:hover {
+  color: #a8345a;
+}
+
+/* ----- Footer ----- */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  background-color: var(--pink-light);
+  color: var(--pink-dark);
+  font-size: 0.9rem;
+}
+
+/* ----- Small screens (phone) ----- */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  main {
+    margin: 15px;
+    padding: 18px;
+  }
+}
+
+
+/* ----- Tables ----- */
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  background-color: var(--white);
+  table-layout: fixed;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+caption {
+  padding: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--pink-dark);
+}
+
+th {
+  background-color: var(--pink-main);
+  color: var(--white);
+  padding: 8px 6px;
+  font-size:0.75rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--pink-light);
+  text-align: center;
+  vertical-align: middle;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--pink-bg);
+}
+
+tbody tr:hover {
+  background-color: var(--pink-light);
+}
+
+table.simple {
+  min-width: 0;
+  table-layout: auto;
+  font-size: 0.9rem;
+}
+
+table.simple th,
+table.simple td {
+  text-align: left;
+  padding: 10px 12px;
+}
